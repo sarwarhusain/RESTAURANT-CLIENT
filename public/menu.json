@@ -1,0 +1,345 @@
+[
+  {
+    "_id": "1",
+    "name": "Haddock",
+    "recipe": "Chargrilled fresh tuna steak (served medium rare) on classic Niçoise salad with French beans.",
+    "image": "https://ibb.co.com/B50g2tkB",
+    "category": "salad",
+    "price": 14.7
+  },
+  {
+    
+    "_id": "2",
+    "name": "Chicken and Walnut Salad",
+    "recipe": "Chargrilled chicken with avocado, baby gem lettuce, spinach, shallots, French beans, walnuts, croutons and mustard dressing.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "salad",
+    "price": 13.5
+  },
+  {
+    "_id": "3",
+    "name": "Tuna Niçoise",
+    "recipe": "Warm goats cheese and roasted vegetable salad with black olive tapenade crostini.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "salad",
+    "price": 10.5
+  },
+  {
+    "_id": "4",
+    "name": "Roasted Pork Belly Salad",
+    "recipe": "Roasted pork belly with braised cabbage, apples, thyme and calvados jus.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "salad",
+    "price": 14.5
+  },
+  {
+    "_id": "5",
+    "name": "Goats Cheese Salad",
+    "recipe": "Fresh goats cheese with roasted peppers and mixed greens.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2017/01/bbq-370x247.jpg",
+    "category": "salad",
+    "price": 12.9
+  },
+  {
+    "_id": "005",
+    "name": "Goats Cheese Salad",
+    "recipe": "Fresh goats cheese with roasted peppers and mixed greens.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2017/01/bbq-370x247.jpg",
+    "category": "salad",
+    "price": 12.9
+  },
+
+  {
+    "_id": "6",
+    "name": "Breton Fish Stew",
+    "recipe": "French-style fish stew with herbs and vegetables.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-8-370x247.jpg",
+    "category": "soup",
+    "price": 12.9
+  },
+  {
+    "_id": "7",
+    "name": "Tomato Basil Soup",
+    "recipe": "Classic creamy tomato soup with fresh basil.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "soup",
+    "price": 9.9
+  },
+  {
+    "_id": "8",
+    "name": "Chicken Soup",
+    "recipe": "Comforting chicken broth with vegetables and herbs.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "soup",
+    "price": 11.5
+  },
+  {
+    "_id": "9",
+    "name": "Mushroom Soup",
+    "recipe": "Cream of mushroom soup with truffle oil.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "soup",
+    "price": 10.5
+  },
+  {
+    "_id": "10",
+    "name": "Seafood Soup",
+    "recipe": "Rich seafood broth with prawns, squid and clams.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-1-370x247.jpg",
+    "category": "soup",
+    "price": 14.7
+  },
+  {
+    "_id": "101",
+    "name": "Seafood Soup",
+    "recipe": "Rich seafood broth with prawns, squid and clams.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-1-370x247.jpg",
+    "category": "soup",
+    "price": 14.7
+  },
+
+  {
+    "_id": "11",
+    "name": "Orange Juice",
+    "recipe": "Freshly squeezed oranges served chilled.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-1-370x247.jpg",
+    "category": "drinks",
+    "price": 5.5
+  },
+  {
+    "_id": "12",
+    "name": "Lemonade",
+    "recipe": "Homemade lemonade with mint.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "drinks",
+    "price": 4.5
+  },
+  {
+    "_id": "13",
+    "name": "Cappuccino",
+    "recipe": "Classic Italian cappuccino with frothy milk.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "drinks",
+    "price": 6.0
+  },
+  {
+    "_id": "14",
+    "name": "Iced Coffee",
+    "recipe": "Cold brewed coffee served with ice cubes.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "drinks",
+    "price": 6.5
+  },
+    {
+    "_id": "150",
+    "name": "Mango Smoothie",
+    "recipe": "Fresh mango blended with yogurt and honey.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "drinks",
+    "price": 7.5
+  },
+  {
+    "_id": "15",
+    "name": "Mango Smoothie",
+    "recipe": "Fresh mango blended with yogurt and honey.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "drinks",
+    "price": 7.5
+  },
+
+  {
+    "_id": "16",
+    "name": "Chocolate Cake",
+    "recipe": "Rich chocolate sponge with ganache topping.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-1-370x247.jpg",
+    "category": "desserts",
+    "price": 8.9
+  },
+  {
+    "_id": "17",
+    "name": "Cheesecake",
+    "recipe": "Classic New York cheesecake with berries.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "desserts",
+    "price": 9.9
+  },
+  {
+    "_id": "18",
+    "name": "Ice Cream",
+    "recipe": "Vanilla ice cream with chocolate sauce.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "desserts",
+    "price": 6.5
+  },
+  {
+    "_id": "19",
+    "name": "Fruit Tart",
+    "recipe": "Fresh tart filled with custard and seasonal fruits.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "desserts",
+    "price": 7.5
+  },
+    {
+    "_id": "299",
+    "name": "Brownie",
+    "recipe": "Fudgy brownie with walnuts.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "desserts",
+    "price": 5.9
+  },
+  {
+    "_id": "20",
+    "name": "Brownie",
+    "recipe": "Fudgy brownie with walnuts.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "desserts",
+    "price": 5.9
+  },
+
+  {
+    "_id": "21",
+    "name": "Margherita Pizza",
+    "recipe": "Classic tomato, mozzarella, and basil.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2017/01/bbq-370x247.jpg",
+    "category": "pizza",
+    "price": 12.0
+  },
+  {
+    "_id": "22",
+    "name": "Pepperoni Pizza",
+    "recipe": "Cheese pizza with spicy pepperoni slices.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "pizza",
+    "price": 13.5
+  },
+  {
+    "_id": "23",
+    "name": "BBQ Chicken Pizza",
+    "recipe": "Smoky BBQ sauce with chicken, onions and cheese.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "pizza",
+    "price": 14.5
+  },
+  {
+    "_id": "24",
+    "name": "Veggie Pizza",
+    "recipe": "Mozzarella with roasted seasonal vegetables.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "pizza",
+    "price": 11.9
+  },
+    {
+    "_id": "205",
+    "name": "Goats Cheese Pizza",
+    "recipe": "Pizza with goats cheese, caramelized onions and spinach.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-8-370x247.jpg",
+    "category": "pizza",
+    "price": 14.5
+  },
+  {
+    "_id": "25",
+    "name": "Goats Cheese Pizza",
+    "recipe": "Pizza with goats cheese, caramelized onions and spinach.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-8-370x247.jpg",
+    "category": "pizza",
+    "price": 14.5
+  },
+
+  {
+    "_id": "26",
+    "name": "Roast Duck Breast",
+    "recipe": "Roasted duck breast with gratin potato and cherry sauce.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "popular",
+    "price": 14.5
+  },
+  {
+    "_id": "27",
+    "name": "Fish Parmentier",
+    "recipe": "Sautéed breaded veal escalope with watercress and lemon.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-8-370x247.jpg",
+    "category": "popular",
+    "price": 9.5
+  },
+  {
+    "_id": "28",
+    "name": "Roasted Pork Belly",
+    "recipe": "Roasted pork belly with gratin potato and herbs.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "popular",
+    "price": 14.5
+  },
+  {
+    "_id": "29",
+    "name": "Grilled Salmon",
+    "recipe": "Chargrilled salmon fillet with vegetables.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "popular",
+    "price": 15.5
+  },
+  {
+    "_id": "30",
+    "name": "Tuna Niçoise",
+    "recipe": "Niçoise salad topped with seared tuna.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "popular",
+    "price": 12.5
+  },
+  {
+    "_id": "322",
+    "name": "Tuna Niçoise",
+    "recipe": "Niçoise salad topped with seared tuna.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "popular",
+    "price": 12.5
+  },
+
+  {
+    "_id": "31",
+    "name": "Special Grill",
+    "recipe": "Mixed grill of chicken, beef and lamb.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-1-370x247.jpg",
+    "category": "offered",
+    "price": 19.5
+  },
+  {
+    "_id": "32",
+    "name": "Vegetable Platter",
+    "recipe": "Assorted seasonal roasted vegetables.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-2-370x247.jpg",
+    "category": "offered",
+    "price": 11.5
+  },
+  {
+    "_id": "33",
+    "name": "Seafood Platter",
+    "recipe": "Grilled prawns, calamari, and fish.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-3-370x247.jpg",
+    "category": "offered",
+    "price": 21.0
+  },
+  {
+    "_id": "34",
+    "name": "Family Combo",
+    "recipe": "Combo platter of pizza, salad and drinks.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-4-370x247.jpg",
+    "category": "offered",
+    "price": 25.0
+  },
+  {
+    "_id": "35",
+    "name": "Chef's Special",
+    "recipe": "Daily chef’s special dish with sides.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "offered",
+    "price": 17.5
+  },
+  {
+    "_id": "36",
+    "name": "Chef's Special",
+    "recipe": "Daily chef’s special dish with sides.",
+    "image": "https://cristianonew.ukrdevs.com/wp-content/uploads/2016/08/product-5-370x247.jpg",
+    "category": "offered",
+    "price": 17.5
+  }
+]
