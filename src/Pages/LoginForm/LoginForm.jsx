@@ -13,8 +13,10 @@ const LoginForm = () => {
   const [disable, setDisable] = useState(true);
   const { signIn } = useContext(AuthContext);
   const navigate = useNavigate();
+
   const location = useLocation();
   const from = location.state?.from?.pathname || "/";
+  console.log("state is here", location.state);
 
   useEffect(() => {
     loadCaptchaEnginge(3); //how many  code u want to generate
@@ -96,7 +98,7 @@ const LoginForm = () => {
                     placeholder="Generate the code"
                   />
                 </div>
-                <button disabled={disable} className="btn btn-neutral mt-4">
+                <button disabled={false} className="btn btn-neutral mt-4">
                   Sign In
                 </button>
                 <p>

@@ -14,6 +14,7 @@ const SignUp = () => {
   } = useForm();
   const { createUser, updateUserProfile } = useContext(AuthContext);
   const navigate = useNavigate();
+  
   const onSubmit = (data) => {
     console.log(data);
     createUser(data.email, data.password).then((result) => {

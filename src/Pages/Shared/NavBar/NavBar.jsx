@@ -1,14 +1,18 @@
 import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../../providers/AuthProvider";
+import { GiShoppingCart } from "react-icons/gi";
+import useCart from "../../../hooks/useCart";
 
 const NavBar = () => {
   const { user, logOut } = useContext(AuthContext);
+  const [cart] = useCart();
   const handeLogOut = () => {
     logOut()
       .then(() => {})
       .catch((error) => console.log(error));
   };
+
   const navOption = (
     <>
       <li>
@@ -23,21 +27,6 @@ const NavBar = () => {
       <li>
         <Link to={"/secret"}>Secret</Link>
       </li>
-
-      {user ? (
-        <>
-          <span>{user?.displayName}</span>
-          <button onClick={handeLogOut} className="btn btn-ghost">
-            LogOut
-          </button>
-        </>
-      ) : (
-        <>
-          <li>
-            <Link to={"/login"}>Login</Link>
-          </li>
-        </>
-      )}
     </>
   );
 
@@ -72,11 +61,33 @@ const NavBar = () => {
           </div>
           <a className="btn btn-ghost text-xl">Bambino</a>
         </div>
-        <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1 uppercase">{navOption}</ul>
+        <div className="navbar-center hidden text-white lg:flex">
+          <ul className="menu menu-horizontal  px-1 uppercase">{navOption}</ul>
         </div>
-        <div className="navbar-end">
-          <button className="btn btn-ghost">GetStarted</button>
+        <div className="navbar-end gap-5">
+          <Link to="/">
+            {" "}
+            <button className="btn">
+              <GiShoppingCart className="mr-2" />{" "}
+              <div className="badge badge-sm badge-secondary">
+                {cart.length}
+              </div>
+            </button>
+          </Link>
+
+          {user ? (
+            <>
+              {/* <span>{user?.displayName}</span> */}
+
+              <button onClick={handeLogOut} className="btn btn-ghost">
+                LogOut
+              </button>
+            </>
+          ) : (
+            <>
+              <Link to={"/login"}>Login</Link>
+            </>
+          )}
         </div>
       </div>
     </>

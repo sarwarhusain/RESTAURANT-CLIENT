@@ -2,10 +2,10 @@ import "react-responsive-carousel/lib/styles/carousel.min.css"; // requires a lo
 import { Carousel } from "react-responsive-carousel";
 import img1 from "../../../../images/home/01.jpg";
 import img2 from "../../../../images/home/02.jpg";
-import img3 from "../../../../images/home/03.png";
+import img3 from "../../../../images/home/03.jpg";
 import img4 from "../../../../images/home/04.jpg";
-import img5 from "../../../../images/home/05.png";
-import img6 from "../../../../images/home/05.png";
+import img5 from "../../../../images/home/05.jpg";
+import img6 from "../../../../images/home/06.jpg";
 const Banner = () => {
   return (
     <Carousel>

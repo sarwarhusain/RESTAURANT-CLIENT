@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 const useMenu = () => {
-  const date =new Date()
+  const date = new Date();
   const [menu, setMenu] = useState([]);
   const [loading, setLoading] = useState(true);
   useEffect(() => {
@@ -12,6 +12,6 @@ const useMenu = () => {
         setLoading(false);
       });
   }, []);
-  return [menu,loading,date];
+  return [menu, loading, date];
 };
 export default useMenu;

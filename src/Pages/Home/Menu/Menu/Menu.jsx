@@ -1,4 +1,4 @@
-import menuImg from "../../../../../images/menu/banner3.jpg";
+import menuImg from "../../../../../images/home/banner.jpg";
 import dessertsImg from "../../../../../images/menu/salad-bg.jpg";
 import pizzaImg from "../../../../../images/menu/pizza-bg.jpg";
 import saladImg from "../../../../../images/menu/salad-bg.jpg";

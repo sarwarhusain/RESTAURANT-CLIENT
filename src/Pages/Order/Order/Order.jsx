@@ -1,4 +1,4 @@
-import CoverImg from "../../../../images/shop/order.jpg";
+import CoverImg from "../../../../images/home/04.jpg";
 import { Tab, Tabs, TabList, TabPanel } from "react-tabs";
 import "react-tabs/style/react-tabs.css";
 import OrderTab from "../OrderTab/OrderTab";
